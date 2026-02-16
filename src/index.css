@@ -1,0 +1,4 @@
+/* Minimal base — main styles in App.css */
+#root {
+  min-height: 100vh;
+}
